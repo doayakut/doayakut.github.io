@@ -1,4 +1,5 @@
 
+# ML Interview - Note to self
 ### The big 5 of an ML Training interview answer
 
 - Problem
@@ -7,29 +8,29 @@
 - Monitoring
 - Evaluation
 
-### The Problem
+#### The Problem
 
 - Objectives
 - Scope
 
-### Data
+#### Data
 
 - Input and output
 - Collection and Preprocessing
 - ML Data Pipeline
 
-### Model
+#### Model
 
 - Stages
 - Architecture
 - Tuning
 
-### Monitoring
+#### Monitoring
 
 - Stability
 - Efficiency
 
-### Evaluation
+#### Evaluation
 
 - Metrics
 - Greenlight to production
