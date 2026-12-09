@@ -1,0 +1,1 @@
+I’m a Software Engineer and Applied Scientist focused on Machine Learning, NLP, user behavior modeling, and recommendation systems. Along the way, I’ve worked on research and engineering teams at Pinterest, Amazon, IBM’s Thomas J. Watson Research Center, and UMBC.
